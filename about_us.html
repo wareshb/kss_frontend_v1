@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>عن الشركة — الخوارزمي للحلول الذكية</title>
+  <meta name="description" content="عن شركة الخوارزمي للحلول الذكية: رؤيتنا، قيمنا، رسالتنا"/>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"/>
+
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+
+  <style>
+    :root{
+      --bg:#0b1020; --ink:#0f172a; --muted:#94a3b8;
+      --primary:#0ea5e9; --primary-2:#22d3ee; --glass:rgba(255,255,255,.06);
+    }
+    body{font-family:"Cairo",system-ui; background:var(--bg); color:#e5e7eb; overflow-x:hidden}
+    a{color:#fff; text-decoration:none}
+    .nav-link{opacity:.9}
+    .nav-link.active, .nav-link:hover{color:#22d3ee}
+
+    /* Hero */
+    .hero{
+      min-height:58vh; position:relative; display:grid; place-items:center; text-align:center;
+      background: url("images/technology1.jpg") center/cover no-repeat fixed;
+    }
+    .hero::before{content:""; position:absolute; inset:0;
+      background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.6))}
+    .hero .inner{position:relative; z-index:1}
+    .badge-soft{background:rgba(34,211,238,.15); color:#9ae6ff; border:1px solid rgba(34,211,238,.35);
+      padding:.3rem .7rem; border-radius:999px; font-weight:700; font-size:.9rem}
+    .title{font-weight:900; font-size:clamp(1.8rem,4vw,3.2rem); line-height:1.2}
+    .gradient{background:linear-gradient(90deg,#38bdf8,#22d3ee 40%,#a78bfa); -webkit-background-clip:text; color:transparent}
+
+    /* Section */
+    .section{padding:70px 0}
+    .glass{
+      background:var(--glass); border:1px solid rgba(255,255,255,.12);
+      backdrop-filter: blur(10px); border-radius:18px;
+      box-shadow:0 20px 60px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.05);
+    }
+    .kicker{color:#9ae6ff; font-weight:800; letter-spacing:.5px}
+    .lead{color:#cbd5e1}
+
+    /* Cards */
+    .icon-wrap{
+      width:54px; height:54px; display:grid; place-items:center; border-radius:14px;
+      background:linear-gradient(135deg,var(--primary),var(--primary-2)); color:#0b1020;
+      box-shadow:0 12px 28px rgba(34,211,238,.25)
+    }
+    .about-card{height:100%; padding:22px}
+    .about-card h5{font-weight:800}
+    .about-card p{color:#cbd5e1}
+
+    /* Timeline (Values) */
+    .timeline{position:relative; padding-right:18px}
+    .timeline::before{content:""; position:absolute; right:9px; top:6px; bottom:6px; width:2px; background:rgba(148,163,184,.3)}
+    .tl-item{position:relative; padding-right:28px; margin-bottom:18px}
+    .tl-item::before{content:""; position:absolute; right:0; top:6px; width:18px; height:18px; border-radius:50%;
+      background:linear-gradient(135deg,var(--primary),var(--primary-2)); box-shadow:0 0 0 4px rgba(34,211,238,.2)}
+
+    /* Footer */
+    .footer{border-top:1px solid rgba(255,255,255,.08); background:rgba(0,0,0,.2)}
+    .btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2)); border:0; font-weight:800}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent position-fixed w-100" style="z-index:50">
+    <div class="container py-2">
+      <a href="index.html" class="navbar-brand d-flex align-items-center gap-2">
+        <img src="images/logo.png" alt="الخوارزمي" style="height:38px">
+        <strong>الخوارزمي</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link active">عن الشركة</a></li>
+          <li class="nav-item"><a href="our_projects.html" class="nav-link">أنظمة الشركة</a></li>
+          <li class="nav-item"><a href="news.html" class="nav-link">أخبار وفعاليات</a></li>
+          <li class="nav-item"><a href="request.html" class="nav-link">طلب خدمة</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">تواصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="inner container" data-aos="fade-up">
+      <span class="badge-soft">عن الشركة</span>
+      <h1 class="title mt-3">
+        من نحن في <span class="gradient">الخوارزمي للحلول الذكية</span>
+      </h1>
+      <p class="lead mt-2">نبني أنظمة ويب وتطبيقات جوال ومنصات سحابية بمعايير موثوقة وتجربة استخدام مميزة.</p>
+    </div>
+  </header>
+
+  <!-- ABOUT COMPANY -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-7" data-aos="fade-up">
+          <div class="glass p-4 p-md-5 h-100">
+            <div class="kicker mb-2">عن الشركة</div>
+            <h3 class="fw-bold mb-3">حلول برمجية متكاملة تُسند نمو أعمالكم</h3>
+            <p class="lead mb-0">
+              تأسست الخوارزمي لتقديم حلول تقنية عملية وحديثة للقطاعين الحكومي والخاص. نغطي دورة التطوير كاملة
+              من تحليل المتطلبات والتصميم إلى البناء والاختبار والإطلاق، مع دعم وتطوير مستمرين.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass p-4 h-100">
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="d-flex align-items-start about-card glass">
+                  <div class="icon-wrap me-3"><i class="fa-solid fa-sitemap"></i></div>
+                  <div>
+                    <h5 class="mb-1">حلول مؤسسية</h5>
+                    <p class="mb-0">أنظمة موارد ومحاسبة ومدارس وبلديات مع تكاملات وخدمات سحابية.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex align-items-start about-card glass">
+                  <div class="icon-wrap me-3"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                  <div>
+                    <h5 class="mb-1">تطبيقات الويب والجوال</h5>
+                    <p class="mb-0">واجهات حديثة وأداء عالٍ وتجربة مستخدم مدروسة.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex align-items-start about-card glass">
+                  <div class="icon-wrap me-3"><i class="fa-solid fa-shield-halved"></i></div>
+                  <div>
+                    <h5 class="mb-1">أمن وموثوقية</h5>
+                    <p class="mb-0">بنية آمنة، نسخ احتياطي، ومراقبة التشغيل لضمان الاستمرارية.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- row -->
+    </div>
+  </section>
+
+  <!-- VISION + MISSION -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="glass p-4 p-md-5 h-100">
+            <div class="kicker mb-2">رؤيتنا</div>
+            <h3 class="fw-bold mb-3">الريادة في التحول الرقمي محليًا وإقليميًا</h3>
+            <p class="mb-0">
+              أن نكون الشريك التقني الموثوق الذي يدفع عجلة التحول الرقمي عبر حلول سريعة وآمنة وسهلة الاستخدام
+              تُمكّن الجهات من تقديم خدمات رقمية ذات أثر ملموس للمستخدم النهائي.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass p-4 p-md-5 h-100">
+            <div class="kicker mb-2">رسالتنا</div>
+            <h3 class="fw-bold mb-3">نُبسّط التقنية لتصنع فرقًا في أعمالكم</h3>
+            <p class="mb-0">
+              تقديم حلول برمجية متكاملة تبدأ من الفكرة وتنتهي إلى منتج مستدام، مع نقل المعرفة وبناء قدرات الفرق
+              لدى عملائنا لتحقيق استقلالية رقمية طويلة الأمد.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section">
+    <div class="container">
+      <div class="glass p-4 p-md-5">
+        <div class="kicker mb-2">قيمنا</div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="timeline">
+              <div class="tl-item">
+                <h5 class="fw-bold mb-1">الجودة قبل كل شيء</h5>
+                <p class="mb-0">معايير تطوير واختبار صارمة، واهتمام بتجربة المستخدم والأمان.</p>
+              </div>
+              <div class="tl-item">
+                <h5 class="fw-bold mb-1">السرعة مع الإتقان</h5>
+                <p class="mb-0">تسليم مرحلي متدرج يختصر الزمن ويحفظ الجودة.</p>
+              </div>
+              <div class="tl-item">
+                <h5 class="fw-bold mb-1">الشفافية</h5>
+                <p class="mb-0">تواصل واضح وتقارير دورية ومؤشرات أداء قابلة للقياس.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline">
+              <div class="tl-item">
+                <h5 class="fw-bold mb-1">الابتكار</h5>
+                <p class="mb-0">تبني حلول حديثة مدعومة بأفضل الممارسات والأطر.</p>
+              </div>
+              <div class="tl-item">
+                <h5 class="fw-bold mb-1">الشراكة</h5>
+                <p class="mb-0">نفكر كجزء من فريق العميل ونقيس النجاح بقيمة الأعمال.</p>
+              </div>
+              <div class="tl-item">
+                <h5 class="fw-bold mb-1">الاستدامة</h5>
+                <p class="mb-0">صيانة وتطوير مستمر مع توثيق ومعرفة قابلة للنقل.</p>
+              </div>
+            </div>
+          </div>
+        </div><!-- row -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="glass p-4 p-md-5 text-center" data-aos="zoom-in">
+        <h3 class="fw-bold mb-2">هل تريد معرفة المزيد أو بدء مشروعك؟</h3>
+        <p class="lead mb-3">يسعدنا تواصلك معنا لاكتشاف كيف يمكن لحلولنا دعم أهدافك.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg px-4">تواصل معنا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+      <div>© 2025 الخوارزمي للحلول الذكية</div>
+      <div class="d-flex gap-3">
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init({once:true,duration:800,easing:'ease-out-quart'});</script>
+</body>
+</html>

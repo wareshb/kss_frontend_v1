@@ -1,0 +1,41 @@
+<!-- NAVBAR: Modern Glass, Sticky, RTL-aware -->
+<nav class="navbar navbar-expand-lg navbarrrr nav-modern fixed-top">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.png" class="brand-logo" alt="AL-KHWARIZMI" />
+      <div class="navbar-brand-text d-flex flex-column ms-2 me-2 text-center">
+        <strong class="brand-name" data-i18n="brand_name"></strong>
+        <small class="brand-slogan" data-i18n="brand_slogan"></small>
+      </div>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto align-items-lg-center nav-links">
+        <li class="nav-item"><a href="index.html" class="nav-link nav-ani" data-i18n="nav_home"></a></li>
+        <li class="nav-item"><a href="about_us.html" class="nav-link nav-ani" data-i18n="nav_about"></a></li>
+        <li class="nav-item"><a href="our_projects.html" class="nav-link nav-ani" data-i18n="nav_products"></a></li>
+        <li class="nav-item"><a href="agents.html" class="nav-link nav-ani" data-i18n="nav_agents"></a></li>
+        <li class="nav-item"><a href="news.html" class="nav-link nav-ani" data-i18n="nav_news_events"></a></li>
+        <li class="nav-item d-none d-lg-inline">
+          <a href="request.html" class="btn btn-primary btn-sm px-3 ms-lg-2 me-lg-2 nav-cta" data-i18n="nav_request_service"></a>
+        </li>
+        <li class="nav-item d-lg-none"><a href="request.html" class="nav-link" data-i18n="nav_request_service"></a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link nav-ani" data-i18n="nav_contact"></a></li>
+      </ul>
+
+      <!-- Language -->
+      <div class="language-switcher ml-3 d-flex">
+        <button class="lang-btn" onclick="loadLanguage('en')" title="English">🇬🇧</button>
+        <button class="lang-btn" onclick="loadLanguage('ar')" title="العربية">🇸🇦</button>
+      </div>
+    </div>
+  </div>
+</nav>

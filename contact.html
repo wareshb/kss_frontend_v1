@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>تواصل معنا — الخوارزمي للحلول الذكية</title>
+  <meta name="description" content="تواصل مع شركة الخوارزمي للحلول الذكية للاستفسارات وطلب الخدمات"/>
+
+  <!-- خطوط -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"/>
+
+  <!-- Bootstrap 4 + AOS + Icons (متوافق مع مشروعك) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="css/aos.css"/>
+  <link rel="stylesheet" href="css/font-awesome.min.css"/>
+
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent position-fixed w-100" style="z-index:50">
+    <div class="container py-2">
+      <a href="index.html" class="navbar-brand d-flex align-items-center gap-2">
+        <img src="images/logo.png" alt="الخوارزمي" style="height:38px">
+        <strong>الخوارزمي</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link active">عن الشركة</a></li>
+          <li class="nav-item"><a href="our_projects.html" class="nav-link">أنظمة الشركة</a></li>
+          <li class="nav-item"><a href="news.html" class="nav-link">أخبار وفعاليات</a></li>
+          <li class="nav-item"><a href="request.html" class="nav-link">طلب خدمة</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">تواصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero-contact">
+    <div class="hero-inner container" data-aos="fade-up">
+      <span class="badge-soft">تواصل معنا</span>
+      <h1 class="title mt-3">نتطلّع لسماعك في <span class="gradient">الخوارزمي للحلول الذكية</span></h1>
+      <p class="lead mt-2">أرسل استفسارك أو اطلب عرضًا وسنرد خلال 24 ساعة عمل.</p>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <!-- معلومات -->
+        <div class="col-lg-5 mb-4" data-aos="fade-up">
+          <div class="glass p-4 p-md-5 h-100">
+            <h4 class="fw-bold mb-3">بيانات التواصل</h4>
+
+            <div class="info-row d-flex align-items-start">
+              <div class="icon-wrap ml-3"><i class="fa fa-envelope"></i></div>
+              <div>
+                <div class="text-muted small">البريد</div>
+                <a href="mailto:info@alkhwarizmi.com">info@alkhwarizmi.com</a>
+              </div>
+            </div>
+
+            <div class="info-row d-flex align-items-start">
+              <div class="icon-wrap ml-3"><i class="fa fa-phone"></i></div>
+              <div>
+                <div class="text-muted small">الهاتف</div>
+                <a href="tel:+967777777777">+967 777 777 777</a>
+              </div>
+            </div>
+
+            <div class="info-row d-flex align-items-start">
+              <div class="icon-wrap ml-3"><i class="fa fa-whatsapp"></i></div>
+              <div>
+                <div class="text-muted small">واتساب</div>
+                <a href="https://wa.me/967777777777" target="_blank" rel="noopener">مراسلة مباشرة</a>
+              </div>
+            </div>
+
+            <div class="info-row d-flex align-items-start">
+              <div class="icon-wrap ml-3"><i class="fa fa-map-marker"></i></div>
+              <div>
+                <div class="text-muted small">العنوان</div>
+                مأرب — الجمهورية اليمنية
+              </div>
+            </div>
+
+            <hr class="my-4" style="border-color:rgba(255,255,255,.15)">
+
+            <p class="mb-2">ساعات العمل</p>
+            <p class="text-muted mb-0">الأحد–الخميس 9:00–17:00</p>
+          </div>
+        </div>
+
+        <!-- النموذج -->
+        <div class="col-lg-7 mb-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass p-4 p-md-5 h-100">
+            <h4 class="fw-bold mb-3">أرسل رسالة</h4>
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group col-md-6">
+                  <label class="small">الاسم</label>
+                  <input type="text" class="form-control" name="name" required minlength="2" placeholder="اسمك الكامل">
+                </div>
+                <div class="form-group col-md-6">
+                  <label class="small">البريد الإلكتروني</label>
+                  <input type="email" class="form-control" name="email" required placeholder="example@domain.com">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-md-6">
+                  <label class="small">الهاتف</label>
+                  <input type="tel" class="form-control" name="phone" placeholder="+967">
+                </div>
+                <div class="form-group col-md-6">
+                  <label class="small">الموضوع</label>
+                  <input type="text" class="form-control" name="subject" required placeholder="موضوع الرسالة">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="small">نص الرسالة</label>
+                <textarea class="form-control" rows="5" name="message" required minlength="10" placeholder="اكتب رسالتك هنا"></textarea>
+              </div>
+
+              <div class="d-flex align-items-center">
+                <button class="btn btn-primary px-4" type="submit">إرسال الرسالة</button>
+                <small id="formMsg" class="text-muted ml-3"></small>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- الخريطة -->
+      <div class="row mt-2" data-aos="zoom-in">
+        <div class="col-12">
+          <div class="map-wrap glass">
+            <!-- غيّر src حسب موقعك -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d2496.963721708928!2d45.32095921680603!3d15.462496222610142!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2s!4v1760984403294!5m2!1sen!2s"
+              width="100%" height="420" frameborder="0" style="border:0" allowfullscreen=""></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- فوتر عبر layout.js -->
+  <!-- <div id="footer"></div> -->
+
+  <footer class="strip py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+      <div>© 2025 الخوارزمي للحلول الذكية</div>
+      <div class="d-flex">
+        <a href="#" class="ml-3"><i class="fa fa-twitter"></i></a>
+        <a href="#" class="ml-3"><i class="fa fa-facebook"></i></a>
+        <a href="#" class="ml-3"><i class="fa fa-instagram"></i></a>
+        <a href="#" class="ml-3"><i class="fa fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script>AOS.init({once:true,duration:800,easing:'ease-out-quart'});</script>
+
+  <!-- إرسال Ajax (اربطه بباك-إندك: POST /v1/contact أو /contact) -->
+  <script>
+    $('#contactForm').on('submit', async function(e){
+      e.preventDefault();
+      const $msg = $('#formMsg').text('جارٍ الإرسال...');
+      const fd = {
+        name: this.name.value.trim(),
+        email: this.email.value.trim(),
+        phone: this.phone.value.trim(),
+        subject: this.subject.value.trim(),
+        message: this.message.value.trim()
+      };
+      // تحقق بسيط
+      if(!fd.name || !fd.email || !fd.subject || fd.message.length < 10){
+        $msg.text('تحقق من الحقول المطلوبة.');
+        return;
+      }
+      try{
+        const res = await fetch('/v1/contact', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify(fd)
+        });
+        if(res.ok){
+          this.reset();
+          $msg.text('تم الاستلام. سنعاود الاتصال بك.');
+        }else{
+          $msg.text('تعذر الإرسال. حاول لاحقًا.');
+        }
+      }catch(err){
+        $msg.text('خطأ في الاتصال.');
+      }
+    });
+  </script>
+</body>
+</html>

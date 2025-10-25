@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Our Projects — AL-KHWARIZMI</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="css/font-awesome.min.css"/>
+  <link rel="stylesheet" href="css/aos.css"/>
+  <link rel="icon" href="images/favicon_io/favicon.ico" type="image/x-icon"/>
+
+  <style>
+    /* Hero */
+    .hero-projects {
+      position: relative;
+      min-height: 52vh;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: url("images/technology1.jpg") center/cover no-repeat fixed;
+      overflow: hidden;
+    }
+    .hero-projects::before{
+      content:"";
+      position:absolute; inset:0;
+      background: linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.55));
+      backdrop-filter: blur(1px);
+    }
+    .hero-inner{ position:relative; z-index:1; text-align:center; }
+    .hero-title{ font-weight:700; letter-spacing:.5px; }
+    .hero-sub{ opacity:.9; }
+
+    /* Filter bar */
+    .filter-bar{
+      position: sticky;
+      top:0;
+      z-index:20;
+      background:#fff;
+      border-bottom:1px solid #eee;
+    }
+    .filter-btn{
+      border:none;
+      background:#f3f5f7;
+      color:#333;
+      padding:.55rem 1rem;
+      border-radius:999px;
+      margin:.25rem .35rem;
+      transition: all .2s ease;
+      font-weight:600;
+    }
+    .filter-btn:hover{ transform: translateY(-1px); }
+    .filter-btn.active{
+      background:#0d6efd;
+      color:#fff;
+      box-shadow:0 6px 16px rgba(13,110,253,.25);
+    }
+
+    /* Project cards */
+    .project-card{
+      position:relative;
+      overflow:hidden;
+      border:0; border-radius:16px;
+      box-shadow:0 10px 30px rgba(0,0,0,.08);
+      transition: transform .35s ease, box-shadow .35s ease;
+      background:#fff;
+    }
+    .project-thumb{
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      width:100%;
+      transition: transform .5s ease;
+    }
+    .project-card:hover .project-thumb{
+      transform: scale(1.06);
+    }
+
+    /* Overlay */
+    .project-overlay{
+      position:absolute; inset:0;
+      display:flex; flex-direction:column; justify-content:flex-end;
+      padding:16px;
+      background: linear-gradient(0deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 55%);
+      color:#fff;
+      opacity:0;
+      transition: opacity .35s ease;
+    }
+    .project-card:hover .project-overlay{ opacity:1; }
+
+    .project-kicker{
+      display:inline-block;
+      background:rgba(255,255,255,.14);
+      padding:.2rem .6rem;
+      border-radius:6px;
+      font-size:.8rem;
+      margin-bottom:.35rem;
+      backdrop-filter: blur(2px);
+    }
+    .project-title{
+      font-size:1.1rem;
+      margin:0 0 .25rem 0;
+      font-weight:700;
+    }
+    .project-desc{
+      font-size:.92rem;
+      opacity:.95;
+      margin:0;
+    }
+
+    /* Reveal animation helper (on filter) */
+    .d-none { display:none !important; }
+
+    /* Section spacing */
+    .section-padding{ padding:64px 0; }
+  </style>
+</head>
+<body>
+
+  <!-- Header (optional: replace with your header.html loader if used) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="" style="height:38px" class="mr-2">
+        <div>
+          <strong>AL-KHWARIZMI</strong><div style="font-size:.8rem;opacity:.8">For Smart Solutions</div>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#nav"
+              aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a href="index.html#about" class="nav-link">Studio</a></li>
+          <li class="nav-item"><a href="projects.html" class="nav-link active">Our Projects</a></li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <!-- Hero -->
+  <header class="hero-projects">
+    <div class="hero-inner">
+      <h1 class="hero-title display-4 mb-2" data-aos="fade-up">Our Projects</h1>
+      <p class="hero-sub lead" data-aos="fade-up" data-aos-delay="100">
+        Modern web, mobile, and cloud solutions delivered with quality.
+      </p>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <div class="filter-bar">
+    <div class="container py-3">
+      <div class="d-flex flex-wrap align-items-center">
+        <span class="mr-2 font-weight-bold text-muted">Filter:</span>
+        <button class="filter-btn active" data-filter="*">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" data-filter="gov">Gov</button>
+        <button class="filter-btn" data-filter="finance">Finance</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projects Grid -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row" id="projects-grid">
+        <!-- Item -->
+        <div class="col-md-6 col-lg-4 mb-4 project-item" data-cat="web gov" data-aos="fade-up">
+          <div class="project-card">
+            <img src="images/project/project-image01.jpg" class="project-thumb" alt="Municipality System">
+            <div class="project-overlay">
+              <span class="project-kicker">Web • Gov</span>
+              <h3 class="project-title">Municipality System</h3>
+              <p class="project-desc">Permits, inspections, workflows, and citizen portal.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div class="col-md-6 col-lg-4 mb-4 project-item" data-cat="mobile gov" data-aos="fade-up" data-aos-delay="50">
+          <div class="project-card">
+            <img src="images/project/project-image02.jpg" class="project-thumb" alt="Citizen Mobile App">
+            <div class="project-overlay">
+              <span class="project-kicker">Mobile • Gov</span>
+              <h3 class="project-title">Citizen Mobile App</h3>
+              <p class="project-desc">Service requests, tracking, and push notifications.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div class="col-md-6 col-lg-4 mb-4 project-item" data-cat="cloud finance" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card">
+            <img src="images/project/project-image03.jpg" class="project-thumb" alt="e-Zakat Platform">
+            <div class="project-overlay">
+              <span class="project-kicker">Cloud • Finance</span>
+              <h3 class="project-title">e-Zakat Platform</h3>
+              <p class="project-desc">Collections, analytics, and digital receipts at scale.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div class="col-md-6 col-lg-4 mb-4 project-item" data-cat="web finance" data-aos="fade-up">
+          <div class="project-card">
+            <img src="images/project/project-image04.jpg" class="project-thumb" alt="POS & Inventory">
+            <div class="project-overlay">
+              <span class="project-kicker">Web • Finance</span>
+              <h3 class="project-title">POS & Inventory</h3>
+              <p class="project-desc">Sales, stock, FIFO, and profit dashboards.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div class="col-md-6 col-lg-4 mb-4 project-item" data-cat="mobile web" data-aos="fade-up" data-aos-delay="50">
+          <div class="project-card">
+            <img src="images/project/project-image05.jpg" class="project-thumb" alt="Health Cards">
+            <div class="project-overlay">
+              <span class="project-kicker">Mobile • Web</span>
+              <h3 class="project-title">Health Cards</h3>
+              <p class="project-desc">Medical forms, fees, and printable ID cards.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div class="col-md-6 col-lg-4 mb-4 project-item" data-cat="cloud web" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card">
+            <img src="images/project/project-image01.jpg" class="project-thumb" alt="Public Works">
+            <div class="project-overlay">
+              <span class="project-kicker">Cloud • Web</span>
+              <h3 class="project-title">Public Works</h3>
+              <p class="project-desc">Licenses, field tasks, and automated workflows.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Call to action -->
+      <div class="text-center mt-4" data-aos="fade-up">
+        <a href="contact.html" class="btn btn-primary btn-lg">
+          Start your project
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (optional: replace with footer loader) -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div>© 2025 AL-KHWARIZMI For Smart Solutions</div>
+      <div>
+        <a href="#" class="text-light mr-3"><i class="fa fa-facebook"></i></a>
+        <a href="#" class="text-light mr-3"><i class="fa fa-twitter"></i></a>
+        <a href="#" class="text-light mr-3"><i class="fa fa-instagram"></i></a>
+        <a href="#" class="text-light"><i class="fa fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/aos.js"></script>
+
+  <script>
+    // AOS init
+    AOS.init({ once: true, duration: 700, easing: 'ease-out-quart' });
+
+    // Simple filter
+    $(function () {
+      const $buttons = $('.filter-btn');
+      const $items = $('.project-item');
+
+      $buttons.on('click', function(){
+        $buttons.removeClass('active');
+        $(this).addClass('active');
+
+        const f = $(this).data('filter');
+        if (f === '*') {
+          $items.removeClass('d-none').attr('data-aos-delay', 0);
+        } else {
+          $items.each(function(){
+            const cats = ($(this).data('cat') || '').split(' ');
+            $(this).toggleClass('d-none', cats.indexOf(f) === -1);
+          });
+        }
+
+        // refresh AOS after reflow
+        setTimeout(() => AOS.refresh(), 150);
+      });
+    });
+  </script>
+</body>
+</html>
